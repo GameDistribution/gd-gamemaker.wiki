@@ -4,7 +4,7 @@
 
 Make sure you have an account and your game is registered on developer.gamedistribution.com
 
-Download the latest version of the plugin from here: game-maker-addon
+Download the latest version of the plugin from here: [GameMaker](https://github.com/GameDistribution/gd-gamemaker/blob/main/com.gamedistribution.gamemaker.yymp)
 
 	•Import the Extension Package into your project.
 
