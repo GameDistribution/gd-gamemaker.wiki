@@ -1,6 +1,9 @@
 #                                           GameDistribution SDK for 
 #                                             Game Maker Studio 2
 
+
+        •Make sure you have an account and your game is registered on developer.gamedistribution.com
+        •Download the latest version of the plugin from here: game-maker-addon
 	•Import the Extension Package into your project.
 
 	•Before you can start your project, you must export your HTML5 project into an empty folder. 
