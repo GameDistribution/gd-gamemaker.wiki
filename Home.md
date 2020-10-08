@@ -15,7 +15,7 @@ In this folder, open up the index.html with a preferred text editor.
 
 	•Go down below in the index.html and insert the following code right after <!-- Run the game code -->
 
-
+      <script type="application/javascript">
         window["GD_OPTIONS"] = {
         "gameId": "CHANGE THIS WITH YOUR GAME ID",
         "onEvent": function(ev) {
