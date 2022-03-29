@@ -24,7 +24,7 @@ In this folder, open up the index.html with a preferred text editor.
             map["event"] = ev.name;
             GMS_API.send_async_event_social(map);
             }
-        }
+        };
 
         (function(d, s, id) {
         var js, fjs = d.getElementsByTagName(s)[0];
